@@ -58,7 +58,7 @@ $result = $client->stkPush(
 // $result['transactionId'], $result['status'], ...
 ```
 
-### B2C Payout
+### Payout
 
 ```php
 $result = $client->b2cPayout(

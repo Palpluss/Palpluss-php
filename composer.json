@@ -1,6 +1,6 @@
 {
     "name": "palpluss/sdk",
-    "description": "Official PHP SDK for the PalPluss payments API — STK Push, B2C payouts, and service wallet management",
+    "description": "Official PHP SDK for the PalPluss payments API — STK Push, payouts, and service wallet management",
     "type": "library",
     "license": "MIT",
     "keywords": [
